@@ -4,7 +4,7 @@
 Exception thrown when checkCompatible fails
 
 ## Implements:
-Stringable, Throwable
+Throwable, Stringable
 
 ## Extend:
 
