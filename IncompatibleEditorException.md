@@ -1,5 +1,4 @@
-##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Contracts\Editor\Exceptions\IncompatibleEditorException
+##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!# Imponeer\Contracts\Editor\Exceptions\IncompatibleEditorException
 
 Exception thrown when checkCompatible fails
 
